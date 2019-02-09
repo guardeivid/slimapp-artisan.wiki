@@ -16,3 +16,4 @@ Front-end de la herramienta **Artisan Web** que se incluye en el proyecto **Slim
 - [migrate:fresh](migrate_fresh)
 - [db:seed](db_seed)
 
+![Config](img/01-menu.png)
