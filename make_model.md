@@ -1,6 +1,7 @@
 ## Make Model
 
-Comando para crear una clase de modelo Eloquent rápidamente.
+Comando para crear una clase de modelo Eloquent rápidamente. Con varias propiedades personalizables.
+(No incluye todas las opciones disponibles del modelo Eloquent, consulte la [documentación](https://laravel.com/docs/5.7/eloquent) para más información).
 
 ![Model](img/02-model.png)
 
@@ -64,7 +65,7 @@ También se puede des-seleccionar la opción y personalizar diferentes opciones:
 ![Model](img/05-model.png)
 
 - Las opciones de clave primaria se pueden generar automáticamente `--autopk`
-> Es necesario que la tabla ya exista en la base de datos configurada!
+> Es necesario que la tabla ya exista previamente en la base de datos configurada!
 
 ![Model](img/06-model.png)
 
@@ -74,12 +75,12 @@ También se puede des-seleccionar la opción y personalizar diferentes opciones:
     public $timestamps = false;
 ```
 
-- Nombre del campo **created_at** `--created_at=created_at`
+- Si utiliza timestamps, nombre del campo **created_at** `--created_at=created_at`
 ```php
     const CREATED_AT = 'created_at';
 ```
 
-- Nombre del campo **updated_at** `--updated_at=updated_at`
+- Si utiliza timestamps, nombre del campo **updated_at** `--updated_at=updated_at`
 ```php
     const UPDATED_AT = 'updated_at';
 ```
@@ -111,6 +112,6 @@ class User extends Model
 ```
 
 - Se puede generar automáticamente la propiedad *$fillable* `--autofill`. Con todos los campos de la tabla.
-> Es necesario que la tabla ya exista en la base de datos configurada!
+> Es necesario que la tabla ya exista previamente en la base de datos configurada!
 
 ![Model](img/08-model.png)
